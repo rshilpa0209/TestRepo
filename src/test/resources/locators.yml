@@ -1,0 +1,8 @@
+checkboxesPage:
+  checkbox1: "(//input[@type='checkbox'])[1]"
+  checkbox2: "/(//input[@type='checkbox'])[2]"
+
+dropdownPage:
+  dropdownList: "//select[@id='dropdown']"
+  option1: "//option[text()='Option 1']"
+  option2: "//option[text()='Option 2']"
